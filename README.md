@@ -50,6 +50,17 @@ output/
 The `all_tickers.csv` file is the one to reuse in later projects — it's in
 long format with a `ticker` column, so you can filter or group easily.
 
+## Tests
+
+Offline tests verify the cleaning, summary, chart, and CSV pipeline on
+synthetic OHLCV data (no network required):
+
+```bash
+python tests/test_pipeline.py
+# or, if you have pytest installed:
+pytest
+```
+
 ## How to read a candlestick
 
 Each bar summarizes one trading day:
